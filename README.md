@@ -53,14 +53,3 @@ The goal of this dashboard is to help users monitor spending behavior and improv
 - Date-wise transaction trend analysis
 - Dynamic KPI cards
 
-## 📂 Files Included
-
-- `Finance_Dashboard.pbix` – Power BI file
-- `finance_dashboard_screenshot.png` – Dashboard preview image
-
-
-
-
-BCA Final Year Student  
-Aspiring Data Analyst  
-LinkedIn: (Add link) 
